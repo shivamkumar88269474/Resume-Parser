@@ -10,4 +10,4 @@ wheels/
 .venv
 
 #resumes folder
-**/resumes/
+resumes/
